@@ -1,0 +1,24 @@
+{
+  "lines": [
+    {
+      "id": "P1",
+      "ordered": 9
+    },
+    {
+      "id": "P2",
+      "ordered": 3
+    }
+  ],
+  "receipts": [
+    {
+      "id": "A",
+      "line_id": "P1",
+      "units": 5
+    },
+    {
+      "id": "B",
+      "line_id": "P1",
+      "units": 4
+    }
+  ]
+}
